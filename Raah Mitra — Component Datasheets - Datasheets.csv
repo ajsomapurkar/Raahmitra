@@ -1,0 +1,14 @@
+﻿Part,Manufacturer,Datasheet,Source,Key specs,Notes
+TF-Luna LiDAR,Benewake,Datasheet A05 · User manual,Official,"UART 115200 baud default; 35 × 21.25 × 12.5 mm; under 5 g",
+ESP32-S3 module (N16R8),Espressif,ESP32-S3-WROOM-1 / 1U datasheet,Official,"16 MB Quad SPI flash, 8 MB Octal SPI PSRAM","Board has a U.FL socket, so likely the 1U version (same PDF)"
+ESP32-S3 chip,Espressif,ESP32-S3 Series datasheet,Official,"Pins, ADC, power",
+MPU6050,TDK InvenSense,Product specification · Product page,Official,"6-axis gyro + accelerometer, I2C",Marked EOL by TDK (replacement: ICM-42670-P). Cheap modules may use clone chips.
+MT3608 boost,Aerosemi,LCSC part page with datasheet,Distributor copy,"2–24 V input; internal 4 A switch current limit; adjustable output",Set output to 5.0–5.1 V before connecting anything
+TP4056 charger,NanJing Top Power,Datasheet REV 2.4,Mirror,"RPROG 1.2 kΩ = 1000 mA charge current; 4.2 V charge voltage",Not hosted on the maker's site
+BC547,onsemi,BC546/D datasheet,Official,"VCEO 45 V; collector current 100 mA",Plenty for the vibration motor
+1N4148,Vishay,Product page,Official,Small-signal fast switching diode,Datasheet link is on the page
+CH343 USB chip,WCH,CH343 datasheet v1E,Mirror,USB to serial,"Only needed for the Windows driver; get the driver from wch.cn"
+18650 cell,Depends on brand,None found yet,None,,Send a photo of the brand on the cell to find its sheet
+Coin vibration motor,Generic,None,None,,"Seller listing only; measure it (Ask 1)"
+"Buttons, slide switches",Generic,None,None,,Seller listing only
+ESP32-S3 dev board (clone),Generic,None,None,,"Seller listing only; measure it (Ask 1)"
