@@ -1,0 +1,80 @@
+{
+  "expo": {
+    "name": "Raah Mitra",
+    "slug": "raahmitra",
+    "scheme": "raahmitra",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "backgroundColor": "#07090D",
+    "icon": "./assets/icon.png",
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#07090D"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "in.raahmitra.app",
+      "infoPlist": {
+        "NSCameraUsageDescription": "Raah Mitra uses the camera to describe what is in front of you.",
+        "NSMicrophoneUsageDescription": "Raah Mitra listens when you press Ask.",
+        "NSLocationWhenInUseUsageDescription": "Your location is sent to your emergency contacts in an SOS.",
+        "NSBluetoothAlwaysUsageDescription": "Raah Mitra connects to your smart stick over Bluetooth."
+      }
+    },
+    "android": {
+      "package": "in.raahmitra.app",
+      "edgeToEdgeEnabled": true,
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "permissions": [
+        "android.permission.CAMERA",
+        "android.permission.RECORD_AUDIO",
+        "android.permission.ACCESS_FINE_LOCATION",
+        "android.permission.ACCESS_COARSE_LOCATION",
+        "android.permission.BLUETOOTH_SCAN",
+        "android.permission.BLUETOOTH_CONNECT",
+        "android.permission.VIBRATE"
+      ]
+    },
+    "plugins": [
+      "expo-router",
+      "expo-font",
+      "expo-secure-store",
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Raah Mitra uses the camera to describe what is in front of you.",
+          "recordAudioAndroid": false
+        }
+      ],
+      [
+        "expo-audio",
+        {
+          "microphonePermission": "Raah Mitra listens when you press Ask."
+        }
+      ],
+      [
+        "expo-location",
+        {
+          "locationWhenInUsePermission": "Your location is sent to your emergency contacts in an SOS."
+        }
+      ],
+      [
+        "react-native-ble-plx",
+        {
+          "isBackgroundEnabled": false,
+          "modes": [],
+          "bluetoothAlwaysPermission": "Raah Mitra connects to your smart stick over Bluetooth."
+        }
+      ]
+    ],
+    "experiments": {
+      "typedRoutes": false
+    }
+  }
+}
